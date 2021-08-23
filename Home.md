@@ -71,15 +71,5 @@ The main of this application is to develop a secure online messaging app. Secure
 
 
 
--------------------- Complete -----------------------
-## Project specifications 
-
-## Design choices
-
-## Format of all the exchanged messages
-
-
-CA: Certification Authority
-
 
 
