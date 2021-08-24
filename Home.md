@@ -1,9 +1,42 @@
+
+<h1 align="center">
+  <br>
+  <a href="https://github.com/MarshaGomez/Security-Message/wiki"><img src="https://github.com/MarshaGomez/Security-Message/blob/main/report/img/cybersecurity-logo.png" alt="Cybersecurity" width="200"></a>
+  <br>
+  Cybersecurity
+  <br>
+</h1>
+
+<h4 align="center">Online Secure Messaging</h4>
+
+<p align="center">
+  <a href="https://www.codetriage.com/marshagomez/security-message">
+    <img src="https://www.codetriage.com/marshagomez/security-message/badges/users.svg"
+         alt="Open Source Helpers">
+  </a>
+  <a href="https://www.codefactor.io/repository/github/marshagomez/security-message">
+    <img src="https://www.codefactor.io/repository/github/marshagomez/security-message/badge"
+         alt="CodeFactor">
+  </a>
+  <a href="https://www.codacy.com/gh/MarshaGomez/Security-Message/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=MarshaGomez/Security-Message&amp;utm_campaign=Badge_Grade">
+    <img src="https://app.codacy.com/project/badge/Grade/692afc75650545a6a85856a09bd576f9"
+         alt="Codacy Badge">
+  </a>
+</p>
+
+<p align="center">
+  <a href="#security-message">Security Message</a> •
+  <a href="#credits">Credits</a> 
+</p>
+
+
 # Security-Message
-This project was created with the main object of create a secure online message chat channel between users. You can take a look at the final Documentation on this [link](https://github.com/MarshaGomez/Security-Message/blob/main/report/Final-Report.pdf) and the wiki report [here](https://github.com/MarshaGomez/Security-Message/wiki)
+
+This project was created with the main object of create a secure online message chat channel between users. You can take a look at the final Documentation on this [link](report/Final-Report.pdf) and the wiki report [here](https://github.com/MarshaGomez/Security-Message/wiki)
 
 - - - -
 
-## Credits
+# Credits
 
 This project was created by the following University of Pisa students:
 
