@@ -25,6 +25,7 @@
 
 <p align="center">
   <a href="#security-message">Security Message</a> •
+  <a href="#Fast-start">Fast Start</a> •
   <a href="#credits">Credits</a> 
 </p>
 
@@ -34,7 +35,7 @@ This project was created with the main object of create a secure online message 
 
 - - - -
 
-## Fast start
+## Fast-start
 
 Let's try and run this chat secure application with the following steps:
 
@@ -46,14 +47,14 @@ Let's try and run this chat secure application with the following steps:
 make all
 ```
 
-5. Start and run the server 
+4. Start and run the server 
 
 ```
 cd Security-Message/build
 ./server
 ```
 
-6. Start and run the client 
+5. Start and run the client 
 
 ```
 cd Security-Message/build
