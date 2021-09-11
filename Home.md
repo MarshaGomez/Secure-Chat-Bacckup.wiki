@@ -37,7 +37,7 @@ This project was created with the main object of create a secure online message 
 
 ## Fast-start
 
-Let's try and run this chat secure application with the following steps:
+Let's try and run this Online Secure Messaging application with the following steps:
 
 1. Clone this project 
 2. Go to the project's root folder: `Security-Message/src`
