@@ -65,10 +65,10 @@ cd Security-Message/build
 
   Command Name | Description
 ------------- | -------------
-**!userlist **               | Displays a list of users currently connected.
-**!startchat <USERNAME> **   | Start a new conversation with one of the available users.
-**!help **                   | Displays the explanation of all the possible commands. Help menu.
-**!exit **                   | Exits the chat secure message application or session that you're currently working in.
+**!userlist**               | Displays a list of users currently connected.
+**!startchat <USERNAME>**   | Start a new conversation with one of the available users.
+**!help**                   | Displays the explanation of all the possible commands. Help menu.
+**!exit**                   | Exits the chat secure message application or session that you're currently working in.
 
 ## Credits
 
