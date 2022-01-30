@@ -40,7 +40,7 @@ This project was created with the main object of create a secure online message 
 Let's try and run this Online Secure Messaging application with the following steps:
 
 1. Clone this project 
-2. Go to the project's root folder: `Security-Message/src`
+2. Go to the project's root folder: `Security-Message/`
 3. Compile the project with the binaries
 
 ```
