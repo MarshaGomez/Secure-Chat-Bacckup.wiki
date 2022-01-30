@@ -31,7 +31,7 @@
 
 # Security-Message
 
-This project was created with the main object of create a secure online message chat channel between users. You can take a look at the final Documentation on this [link](report/Final-Report.pdf) and the wiki report [here](https://github.com/MarshaGomez/Security-Message/wiki)
+This project was created with the main object of create a secure online message chat channel between users. You can take a look at the final Documentation on this [link](report/report/Project%20Report.pdf) and the wiki report [here](https://github.com/MarshaGomez/Security-Message/wiki)
 
 - - - -
 
