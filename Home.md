@@ -6,7 +6,7 @@
   <br>
 </h1>
 
-<h4 align="center">Online Secure Messaging</h4>
+<h4 align="center">Online Messaging Service</h4>
 
 <p align="center">
   <a href="https://www.codetriage.com/marshagomez/Secure-Chat">
